@@ -1,1 +1,2 @@
-Welcome to the AuditTool wiki!
+1. sudo snap install docker
+2. apt install docker-compose
