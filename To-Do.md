@@ -6,7 +6,7 @@
 - aggiungere allegato pingcastle.
 - tutto in inglese
 - bug button ambito
-
+- multi banca
 
 Attività di sviluppo in corso:
 
