@@ -4,6 +4,8 @@
 - autenticazione tramite single sign-on (l'utente appartiene ad un gruppo ad?);
 - aggiungere una pagina di indicatori grafici (anche farlocchi) per il mointoraggio
 - aggiungere allegato pingcastle.
+- tutto in inglese
+- bug button ambito
 
 
 Attività di sviluppo in corso:
