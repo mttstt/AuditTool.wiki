@@ -1,5 +1,9 @@
 ### To Do List
 
+- salvare nella collection l'id dell'auditor. va poi fatta visualizzato il nome resuperandolo
+- autenticazione tramite single sign-on (l'utente appartiene ad un gruppo ad?);
+
+
 Attività di sviluppo in corso:
 
 *	LOW - Aggiungere alla Dashboard libreria documentazione utile (TDB, audit compliance)
