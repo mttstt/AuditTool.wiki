@@ -2,7 +2,6 @@
 
 * [x]   HIGH aggiungere una pagina di indicatori grafici (anche farlocchi) per il mointoraggio
 * [ ]   HIGH - Aggiungere allegato pingcastle.
-* [ ]   MEDIUM - salvare nella collection l'id dell'auditor. va poi fatta visualizzato il nome recuperandolo
 * [ ]   MEDIUM - caricare UO società del gruppo
 * [ ]   MEDIUM - Verifica assegnazione dell'esito per ciascuna verifica (CONTROLLO preliminare per diamante verde)
 * [ ]   MEDIUM - Verifica assenza di buchi nella numerazione delle carenze (CONTROLLO preliminare per diamante verde)
