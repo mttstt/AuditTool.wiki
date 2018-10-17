@@ -9,6 +9,7 @@
 verde)
 * [ ]   MEDIUM - rivedere la sezione VALUTAZIONE (si deve richiedere la valutazione per ciascun rischio esaminato)*
 * [ ]   MEDIUM - use harrison:papa-parse for import/export csv files
+* [ ]   MEDIUM - use multiple user roles
 * [ ]   low - analizzare impostazione test di filiale
 * [ ]   LOW - autenticazione single-sign-on tramite LDAP (l'utente appartiene ad un gruppo ad?);
 * [ ]   LOW - Aggiungere alla Dashboard libreria documentazione utile (TDB, audit compliance)
