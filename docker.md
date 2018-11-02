@@ -3,3 +3,8 @@
     docker cp ../AuditTool.tar.gz helper:/data
     docker rm helper
 
+    docker run -v /bundle d4360901d91c
+
+
+
+
