@@ -1,5 +1,5 @@
     meteor build --architecture=os.linux.x86_64 ../
-    docker run -e ROOT_URL=http://localhost -v /opt/AuditTool:/bundle d4360901d91c
+    docker run -e MONGO_URL=mongodb://127.0.0.1 -e ROOT_URL=http://localhost -v /opt/AuditTool:/bundle d4360901d91c
 
 
 
