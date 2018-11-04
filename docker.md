@@ -1,3 +1,5 @@
+docker run -e MONGO_URL=mongodb://172.20.0.1:27017/audittool -r ROOT_URL=http://localhost mttstt/audittool:0.0.10
+
 # per creare l'immagine container
     docker build .
 
