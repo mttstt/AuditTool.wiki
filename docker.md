@@ -10,6 +10,9 @@ docker run -e MONGO_URL=mongodb://172.20.0.1:27017/audittool -r ROOT_URL=http://
 # access to container
     docker exec -it e344e1b2d225 bash
 
+
+
+
 # HowTo install last version of docker CE on RHEL 7.x
 https://nickjanetakis.com/blog/docker-tip-39-installing-docker-ce-on-redhat-rhel-7x
 
